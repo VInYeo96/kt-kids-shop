@@ -1,0 +1,357 @@
+body {
+  --ink: #203a74;
+  --paper: #fffefa;
+  --fill: #fc583d;
+  --btn: 40px;
+  --radius: 24px;
+  --foot: #e0f5ff;
+  --footer-ink: var(--ink);
+  --muted: #4a5e82;
+  --pad: clamp(26px, 6vw, 128px);
+  font-weight: 600;
+}
+.logo {
+  font: 800 41px/0.87 var(--title);
+  letter-spacing: -0.055em;
+  gap: 5px;
+  margin-top: -7px;
+}
+.logo b:first-child {
+  color: #fb543f;
+  display: inline-block;
+  transform: rotate(-7deg);
+}
+.logo b:nth-child(2) {
+  color: #009c9a;
+  display: inline-block;
+  transform: rotate(6deg);
+}
+.logo svg {
+  width: 36px;
+  transform: rotate(10deg);
+}
+.logo small {
+  position: absolute;
+  bottom: -11px;
+  right: 42px;
+  letter-spacing: 0.32em;
+  font: 900 11px/1 var(--body);
+}
+nav {
+  font-weight: 800;
+  font-size: 16px;
+}
+.hero {
+  background: #b8e9fc;
+}
+.hero .wrap {
+  min-height: clamp(500px, 41vw, 780px);
+  isolation: isolate;
+}
+.art {
+  position: absolute;
+  right: -1.5%;
+  top: 0;
+  height: 100%;
+  aspect-ratio: 1.1;
+  z-index: -1;
+}
+.cover {
+  mask-image:
+    linear-gradient(90deg, transparent, #000 7% 93%, transparent),
+    linear-gradient(0deg, transparent, #000 10% 92%, transparent);
+  mask-composite: intersect;
+  object-fit: contain;
+}
+.copy {
+  padding: 54px 0 84px;
+}
+.hero .eyebrow {
+  letter-spacing: 0.07em;
+  font-weight: 900;
+  margin-bottom: 16px;
+  font-size: 14px;
+  gap: 9px;
+}
+.eyebrow svg {
+  width: 35px;
+  transform: rotate(-10deg);
+}
+h1,
+h2 {
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+h1 {
+  font-size: clamp(68px, 6.9vw, 144px);
+  line-height: 0.94;
+}
+h1 em {
+  font-style: normal;
+  color: #f74d32;
+}
+.copy p {
+  font-size: clamp(17px, 1.35vw, 24px);
+  max-width: 21em;
+  line-height: 1.5;
+  margin: 16px 0 27px;
+}
+.cta {
+  font-weight: 850;
+  font-size: 17px;
+  background: #ed4028;
+  gap: 18px;
+  padding-inline: 29px;
+  box-shadow: 0 4px 0 #bd3423;
+}
+.plane,
+.star,
+.cloud {
+  position: absolute;
+  pointer-events: none;
+}
+.plane {
+  width: 12%;
+  top: 12%;
+  left: 41%;
+  transform: rotate(-12deg);
+  color: var(--ink);
+}
+.star {
+  width: 4.2%;
+  bottom: 19%;
+  left: 41%;
+  transform: rotate(13deg);
+}
+.cloud {
+  width: 10%;
+  right: -1%;
+  top: 11%;
+  transform: rotate(10deg);
+}
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: clamp(24px, 3vw, 55px);
+  fill: var(--paper);
+}
+#shop {
+  padding-top: clamp(24px, 3.3vw, 68px);
+}
+.shophead {
+  justify-content: flex-start;
+}
+.shophead h2 {
+  margin-right: auto;
+}
+.shophead .under {
+  text-decoration: none;
+  border-radius: 40px;
+  font-weight: 800;
+  padding: 12px 18px;
+  background: #fff0bc;
+}
+.filters button {
+  border: none;
+  font-weight: 800;
+  background: #e3f3ff;
+}
+.filters button:nth-child(3):not([aria-pressed="true"]) {
+  background: #ffdfdf;
+}
+.filters button:nth-child(4):not([aria-pressed="true"]) {
+  background: #daf5e2;
+}
+.product strong {
+  font: 750 26px/1.1 var(--title);
+}
+.price {
+  font-weight: 850;
+  font-size: 18px;
+}
+.quick {
+  color: white;
+  background: var(--ink);
+}
+.meta {
+  font-weight: 800;
+}
+@media (max-width: 1130px) {
+  .hero .wrap {
+    min-height: 455px;
+  }
+  .art {
+    width: 55%;
+    height: 100%;
+  }
+  .cover {
+    object-fit: contain;
+  }
+  nav {
+    gap: 22px;
+  }
+  .copy p {
+    max-width: 19em;
+  }
+  .shophead {
+    gap: 12px;
+  }
+  .filters button {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 900px) {
+  body {
+    --pad: 4.6vw;
+  }
+  .hero .wrap {
+    min-height: 400px;
+  }
+  h1 {
+    font-size: 7vw;
+  }
+  .copy {
+    padding: 40px 0 64px;
+  }
+  .copy p {
+    font-size: 16px;
+    max-width: 18em;
+  }
+  .plane {
+    top: 8%;
+  }
+  .star {
+    bottom: 16%;
+  }
+  .cloud {
+    top: 10%;
+  }
+  .filters {
+    width: 100%;
+    order: 4;
+  }
+}
+@media (max-width: 680px) {
+  .bar .logo {
+    font-size: 30px;
+    gap: 3px;
+  }
+  .bar .logo svg {
+    width: 25px;
+  }
+  .bar .logo small {
+    right: 29px;
+    font-size: 8px;
+    bottom: -8px;
+  }
+  .hero .wrap {
+    display: block;
+  }
+  .copy {
+    padding: 28px 0 0;
+    text-align: center;
+  }
+  .hero .eyebrow {
+    font-size: 11px;
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+  .eyebrow svg {
+    width: 23px;
+  }
+  h1 {
+    font-size: clamp(51px, 13vw, 70px);
+  }
+  .copy p {
+    font-size: 15px;
+    margin: 10px auto 18px;
+    max-width: 21em;
+  }
+  .cta {
+    font-size: 15px;
+    padding-inline: 24px;
+  }
+  .art {
+    position: relative;
+    right: auto;
+    width: 100%;
+    height: min(84vw, 360px);
+    margin: 10px auto 15px;
+  }
+  .plane {
+    left: 0;
+    top: 42%;
+    width: 19%;
+  }
+  .star {
+    left: 86%;
+    bottom: 50%;
+    width: 9%;
+  }
+  .cloud {
+    top: 7%;
+    width: 14%;
+  }
+  .shophead .under {
+    font-size: 12px;
+    padding: 10px 14px;
+    gap: 6px;
+  }
+  .filters button {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+  .product strong {
+    font-size: 19px;
+  }
+  .price {
+    font-size: 15px;
+  }
+}
+@media (max-width: 385px) {
+  .filters button {
+    font-size: 11px;
+    padding: 10px 8px;
+  }
+  .shophead .under {
+    padding-inline: 9px;
+  }
+  .bar .logo svg {
+    display: none;
+  }
+  .bar .logo small {
+    right: 2px;
+  }
+}
+.art {
+  aspect-ratio: 1/1;
+  right: 0;
+}
+.cover {
+  mask-image:
+    linear-gradient(90deg, transparent, #000 3% 97%, transparent),
+    linear-gradient(0deg, transparent, #000 11% 91%, transparent);
+}
+@media (min-width: 681px) and (max-width: 1130px) {
+  .art {
+    width: 53%;
+    height: auto;
+    right: -1%;
+  }
+}
+@media (max-width: 680px) {
+  .art {
+    width: min(84vw, 360px);
+  }
+}
+.hero {
+  background: linear-gradient(110deg, #c1edfe 28%, #aee4fa);
+}
+.cover {
+  mask-image:
+    linear-gradient(90deg, transparent, #000 4% 96%, transparent),
+    linear-gradient(0deg, transparent, #000 10% 89%, transparent),
+    radial-gradient(ellipse 95% 71% at 51% 68%, #000 75%, transparent 100%);
+}
